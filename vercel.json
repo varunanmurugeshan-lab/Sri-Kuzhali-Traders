@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/harvest",
+      "destination": "https://coconut-harvest.onrender.com",
+      "permanent": false
+    },
+    {
+      "source": "/harvest/(.*)",
+      "destination": "https://coconut-harvest.onrender.com/$1",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ],

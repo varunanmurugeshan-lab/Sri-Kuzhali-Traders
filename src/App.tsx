@@ -924,7 +924,7 @@ export default function App() {
               {lang === 'ta' ? 'English' : 'தமிழ்'}
             </button>
             <a
-              href="https://coconut-harvest.onrender.com"
+              href="https://www.srikuzhalitraders.com/harvest"
               target="_blank"
               rel="noopener noreferrer"
               className="call-btn"
@@ -1064,7 +1064,7 @@ export default function App() {
               <ChevronRight className="w-4 h-4 opacity-40" />
             </a>
             <a
-              href="https://coconut-harvest.onrender.com"
+              href="https://www.srikuzhalitraders.com/harvest"
               target="_blank"
               rel="noopener noreferrer"
               className="mobile-drawer-link"
