@@ -6,8 +6,8 @@
       "permanent": false
     },
     {
-      "source": "/harvest/(.*)",
-      "destination": "https://coconut-harvest.onrender.com/$1",
+      "source": "/harvest/:path*",
+      "destination": "https://coconut-harvest.onrender.com/:path*",
       "permanent": false
     }
   ],
