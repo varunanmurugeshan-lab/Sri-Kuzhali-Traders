@@ -5,7 +5,7 @@
   <!-- Home page (English) -->
   <url>
     <loc>https://www.srikuzhalitraders.com/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.srikuzhalitraders.com/"/>
@@ -16,7 +16,7 @@
   <!-- Sell page -->
   <url>
     <loc>https://www.srikuzhalitraders.com/#sell</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.srikuzhalitraders.com/#sell"/>
@@ -27,7 +27,7 @@
   <!-- Buy page -->
   <url>
     <loc>https://www.srikuzhalitraders.com/#buy</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.srikuzhalitraders.com/#buy"/>
@@ -38,7 +38,7 @@
   <!-- About section -->
   <url>
     <loc>https://www.srikuzhalitraders.com/#about</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -46,7 +46,7 @@
   <!-- Products section -->
   <url>
     <loc>https://www.srikuzhalitraders.com/#products</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -54,9 +54,17 @@
   <!-- Contact section -->
   <url>
     <loc>https://www.srikuzhalitraders.com/#contact</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
+  </url>
+
+  <!-- Harvest Management System (Owner login) -->
+  <url>
+    <loc>https://coconut-harvest.onrender.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
 </urlset>

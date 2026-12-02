@@ -924,12 +924,11 @@ export default function App() {
               {lang === 'ta' ? 'English' : 'தமிழ்'}
             </button>
             <a
-              href="http://localhost:3000"
+              href="https://coconut-harvest.onrender.com"
               target="_blank"
               rel="noopener noreferrer"
               className="call-btn"
-              style={{
-                background: 'linear-gradient(135deg, #354024, #232C17)',
+              style={{ background: 'linear-gradient(135deg, #354024, #232C17)',
                 border: '1px solid rgba(229,215,196,0.35)',
                 fontSize: '0.84rem',
                 gap: '6px',
@@ -1065,7 +1064,7 @@ export default function App() {
               <ChevronRight className="w-4 h-4 opacity-40" />
             </a>
             <a
-              href="http://localhost:3000"
+              href="https://coconut-harvest.onrender.com"
               target="_blank"
               rel="noopener noreferrer"
               className="mobile-drawer-link"
