@@ -923,6 +923,21 @@ export default function App() {
             <button className="lang-btn" type="button" onClick={toggleLang} aria-label="Switch language">
               {lang === 'ta' ? 'English' : 'தமிழ்'}
             </button>
+            <a
+              href="http://localhost:3000"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="call-btn"
+              style={{
+                background: 'linear-gradient(135deg, #354024, #232C17)',
+                border: '1px solid rgba(229,215,196,0.35)',
+                fontSize: '0.84rem',
+                gap: '6px',
+                whiteSpace: 'nowrap'
+              }}
+            >
+              🌴 {lang === 'ta' ? 'அறுவடை' : 'Harvest Mgmt'}
+            </a>
             <a className="call-btn" href="tel:+919788626461">
               <Phone className="w-3.5 h-3.5" />
               <span className="font-num">9788626461</span>
@@ -1047,6 +1062,16 @@ export default function App() {
               onClick={() => { setRoute('home'); setMobileMenuOpen(false); }}
             >
               <span>{t('n6')}</span>
+              <ChevronRight className="w-4 h-4 opacity-40" />
+            </a>
+            <a
+              href="http://localhost:3000"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mobile-drawer-link"
+              style={{ background: 'linear-gradient(135deg, #354024, #232C17)', color: '#F7F3EB', borderRadius: '10px', marginTop: '0.5rem', border: '1px solid rgba(229,215,196,0.3)' }}
+            >
+              <span>🌴 {lang === 'ta' ? 'அறுவடை மேலாண்மை' : 'Harvest Management'}</span>
               <ChevronRight className="w-4 h-4 opacity-40" />
             </a>
           </div>
