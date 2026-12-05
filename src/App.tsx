@@ -4,6 +4,7 @@
  */
 
 import React, { useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import {
   Phone,
   MapPin,
@@ -3563,6 +3564,7 @@ export default function App() {
           <span className="fab-label">{t('cw')}</span>
         </a>
       </div>
+      <Analytics />
     </>
   );
 }
